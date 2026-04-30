@@ -1,0 +1,35 @@
+AI Predicts Your Failures
+Build
+Dark prophet / Cassandra — blood red, prophetic scrolls, ominous precision
+Three.js fire particles
+Tone.js doom score
+Claude AI API
+WebXR oracle chamber
+Master Prompt — Paste into v0 · Bolt · Base44 · Lovable
+Copy
+Build "AI Predicts Your Failures" for Weboreel using Claude AI API (claude-sonnet-4-20250514, max_tokens:900).
+
+━━━ CORE CONCEPT ━━━
+Warning screen → 3 goals input with timeframes + biggest weakness → Oracle loading with wax seal → 3 prophecy scrolls (failure mode, trigger moment, excuse they'll use, way out for each) → Master prophecy tying all 3 together.
+
+━━━ VISUAL / UI ━━━
+Near-black red #0A0000, blood red #CC0000, ember orange #FF6B35. Archaic/medieval font for prophecy headers + IBM Plex Mono for analysis. Parchment texture on scroll cards. Wax seal SVG. Scroll unfurl animation. Candle flicker CSS on cards.
+
+━━━ 🎵 BACKGROUND MUSIC (Tone.js) ━━━
+Load Tone.js from CDN. Doom oracle score:
+- Entrance: Gregorian chant simulation — Tone.PolySynth, sine waves, unison then open 5th interval, extremely slow (30BPM), reverb 15s
+- Warning screen: single toll of a low bell (Tone.MetalSynth, very low frequency, long decay — Tone.Reverb(20))
+- Oracle loading (wax seal spinning): deep tympani roll (Tone.MembraneSynth rapid repeats, decrescendo)
+- Scroll unfurl: dry parchment crinkle (Tone.NoiseSynth short burst) then dramatic horn stab
+- Each failure prophecy: minor triad on organ (Tone.PolySynth AMSynth) — descends by whole tone each time
+- Master prophecy: full orchestral doom chord (all instruments, ff, long sustain)
+- Way Out section: a single ray of hope — major chord resolution after all the minor
+
+━━━ 🌐 THREE.JS FIRE PARTICLES ━━━
+Three.js: A fire/torch particle system burns behind the UI. Particles (SphereGeometry, very small) spawn at bottom of screen, rise, shrink, and fade. Colors: #FF4400 → #FF8800 → #FFCC00 → transparent. Each prophecy card has its own mini fire torch beside it. Smoke particles (gray, slower, larger) rise above flames. Camera is static. On "Master Prophecy": all fires intensify dramatically (particle count triples, colors brighten). Optional: PointLight with orange color pulses in sync with fire.
+
+━━━ 🤖 CLAUDE AI INTEGRATION ━━━
+Fetch claude-sonnet-4-20250514. System prompt: "You are the Failure Oracle — trained on patterns of human goal abandonment. For each of 3 goals, predict the specific failure mode. For each: THE PROPHECY (2 sentences, eerily specific to their exact goal), THE MOMENT (specific trigger), THE EXCUSE (rationalization they'll tell themselves), THE WAY OUT (one action that breaks this pattern). Write in a mix of archaic drama and cold modern specificity. End with a MASTER PROPHECY revealing their core behavioral pattern across all 3 failures."
+
+━━━ 🥽 WEBXR ORACLE CHAMBER ━━━
+In WebXR: user enters a dark stone oracle chamber. Their 3 goals appear as burning scrolls floating before them. They reach out with controllers to "unroll" each scroll — it unfurls with particle animation and text appears. The oracle speaks their prophecy via Web Speech API (SpeechSynthesis, low pitch setting). Fire particle system fills the chamber floo
